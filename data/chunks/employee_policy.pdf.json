@@ -1,0 +1,13 @@
+[
+  {
+    "text": "Employee Policy\nCompany Name: ABC Technologies\nEmployee ID: HR-204\nWorking Hours: 9 AM to 6 PM.\nAttendance: Employees must mark attendance daily.\nWork From Home: Manager approval is required.\nSalary: Last working day of every month.\nBenefits: Medical insurance and annual bonus.",
+    "source": "employee_policy.pdf",
+    "page_or_section": "page 1",
+    "created_date": "2026-12-02T11:44:19",
+    "last_synced_at": "2026-12-02T12:56:14",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "company_rules.docx": {
+    "hash": "f8f67d76aaf63f99f7d06ee165ac5da23a1e61a4f01371ba9c580d3965979446",
+    "chunks": 5
+  },
+  "employee_data.xlsx": {
+    "hash": "d101ae73441c6ae122138f749e23f7086eb822411d274f06b348904cb2784c8e",
+    "chunks": 6
+  },
+  "employee_policy.pdf": {
+    "hash": "d3ee6854d0d00d69eea2bdf50417ea445b7607cd0802a66eee333d0e861a5081",
+    "chunks": 1
+  },
+  "leave_policy.pdf": {
+    "hash": "c4d225dc81ac1123c77d1ba0be22c21da4e9adc2599406c238437e2ecf2d4941",
+    "chunks": 1
+  },
+  "scanned_policy.pdf": {
+    "hash": "9fb03c4962e369ad36ce87cb7ff2e57639bfb070d786fecb87bc6c326a2a21d1",
+    "chunks": 1
+  }
+}

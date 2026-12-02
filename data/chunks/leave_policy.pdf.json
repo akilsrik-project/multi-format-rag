@@ -1,0 +1,13 @@
+[
+  {
+    "text": "Leave Policy\nAnnual Leave: 20 days.\nSick Leave: 10 days.\nCasual Leave: 5 days.\nLeave Approval: Manager approval is required.\nEmergency Leave: Inform the manager immediately.",
+    "source": "leave_policy.pdf",
+    "page_or_section": "page 1",
+    "created_date": "2026-12-02T11:44:19",
+    "last_synced_at": "2026-12-02T12:56:14",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  }
+]

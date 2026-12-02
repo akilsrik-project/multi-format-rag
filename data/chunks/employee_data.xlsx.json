@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Employee_ID: HR-204, Name: Arun, Department: HR",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 2",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T12:56:14",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-101, Name: Priya, Department: IT",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 3",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T12:56:14",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-302, Name: Kumar, Department: Finance",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 4",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T12:56:14",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Department_ID: D01, Department: HR, Manager: Ravi",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Departments, row 2",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T12:56:14",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Department_ID: D02, Department: IT, Manager: Priya",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Departments, row 3",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T12:56:14",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Department_ID: D03, Department: Finance, Manager: Kumar",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Departments, row 4",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T12:56:14",
+    "allowed_roles": [
+      "hr"
+    ]
+  }
+]

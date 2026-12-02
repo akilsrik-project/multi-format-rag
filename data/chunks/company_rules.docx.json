@@ -1,0 +1,57 @@
+[
+  {
+    "text": "Sick Leave: 10 days.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 1",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T13:01:13",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "Casual Leave: 5 days.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 2",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T13:01:13",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "Leave Approval: Manager approval is required.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 3",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T13:01:13",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "Emergency Leave: Inform the manager immediately.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 4",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T13:01:13",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "Maternity Leave: 26 weeks.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 5",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T13:01:13",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  }
+]
