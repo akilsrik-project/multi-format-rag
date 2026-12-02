@@ -4,7 +4,7 @@
     "source": "company_rules.docx",
     "page_or_section": "paragraph 1",
     "created_date": "2026-12-02T11:21:00",
-    "last_synced_at": "2026-12-02T13:01:13",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "employee",
       "hr"
@@ -15,7 +15,7 @@
     "source": "company_rules.docx",
     "page_or_section": "paragraph 2",
     "created_date": "2026-12-02T11:21:00",
-    "last_synced_at": "2026-12-02T13:01:13",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "employee",
       "hr"
@@ -26,7 +26,7 @@
     "source": "company_rules.docx",
     "page_or_section": "paragraph 3",
     "created_date": "2026-12-02T11:21:00",
-    "last_synced_at": "2026-12-02T13:01:13",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "employee",
       "hr"
@@ -37,7 +37,7 @@
     "source": "company_rules.docx",
     "page_or_section": "paragraph 4",
     "created_date": "2026-12-02T11:21:00",
-    "last_synced_at": "2026-12-02T13:01:13",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "employee",
       "hr"
@@ -48,7 +48,337 @@
     "source": "company_rules.docx",
     "page_or_section": "paragraph 5",
     "created_date": "2026-12-02T11:21:00",
-    "last_synced_at": "2026-12-02T13:01:13",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-101: Employees must submit leave requests at least 3 days in advance, except for emergency leave.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 6",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-102: Sick leave of more than 2 consecutive days requires a medical certificate.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 7",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-103: Unused casual leave cannot be carried forward to the next year.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 8",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-104: Annual leave of up to 10 days can be carried forward with manager approval.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 9",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-105: Paternity leave is 5 working days and must be taken within 3 months of the birth.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 10",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-201: Standard working hours are 9:30 AM to 6:30 PM, Monday to Friday.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 11",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-202: Employees must record attendance daily using the biometric system.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 12",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-203: Three late arrivals in a month will be counted as one day of casual leave.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 13",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-204: Work from home requires manager approval at least one day in advance.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 14",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-205: Employees may work from home a maximum of 2 days per week.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 15",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-301: Travel expenses must be submitted within 15 days with original bills.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 16",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-302: Hotel stays during official travel are reimbursed up to 4000 rupees per night.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 17",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-303: Daily food allowance during travel is 800 rupees.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 18",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-304: Air travel requires prior approval from the department head.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 19",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-305: Mobile and internet reimbursement is limited to 1000 rupees per month.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 20",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-401: New employees have a probation period of 6 months.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 21",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-402: Performance reviews are conducted twice a year, in April and October.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 22",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-403: Employees who complete one year of service are eligible for a performance bonus.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 23",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-404: Notice period for resignation is 60 days for all full-time employees.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 24",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "POL-405: Exit formalities include returning the laptop, ID card and access cards.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 25",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "IT-501: Passwords must be changed every 90 days and must be at least 12 characters long.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 26",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "IT-502: Company laptops must not be used to install unapproved software.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 27",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "IT-503: Confidential documents must not be shared over personal email accounts.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 28",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "IT-504: Lost or stolen devices must be reported to the IT team within 24 hours.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 29",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "SAF-601: Fire drills are conducted every 6 months and attendance is mandatory.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 30",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "SAF-602: Any workplace injury must be reported to HR on the same day.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 31",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "SAF-603: Visitors must register at reception and wear a visitor badge at all times.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 32",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "CON-701: Employees must declare any conflict of interest to their manager in writing.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 33",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "CON-702: Gifts worth more than 2000 rupees from vendors must be reported to HR.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 34",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "employee",
+      "hr"
+    ]
+  },
+  {
+    "text": "CON-703: Harassment of any kind is prohibited and must be reported to the HR committee.",
+    "source": "company_rules.docx",
+    "page_or_section": "paragraph 35",
+    "created_date": "2026-12-02T11:21:00",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "employee",
       "hr"

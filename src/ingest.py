@@ -51,7 +51,21 @@ def add_metadata(items, path):
 
     return chunks
 
-
+def split_item(item, max_chars=300, overlap=50):
+    text = item["text"]
+    if len(text) <= max_chars:
+        return [item]
+    parts = []
+    start = 0
+    n = 1
+    while start < len(text):
+        part = dict(item)
+        part["text"] = text[start:start + max_chars]
+        part["page_or_section"] = f'{item["page_or_section"]}, part {n}'
+        parts.append(part)
+        start += max_chars - overlap
+        n += 1
+    return parts
 def ingest_all():
     CHUNKS_FOLDER.mkdir(parents=True, exist_ok=True)
     state = load_state()
@@ -73,6 +87,7 @@ def ingest_all():
             continue
 
         items = load_document(path)
+        items = [p for item in items for p in split_item(item)]
         chunks = add_metadata(items, path)
 
         out_file = CHUNKS_FOLDER / f"{path.name}.json"

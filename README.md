@@ -27,3 +27,19 @@ Reads 4 types of files, adds metadata to every chunk, skips unchanged files, and
 - Run 1: indexed 4 files, 12 chunks
 - Run 2: 4 unchanged -> skipped
 - Run 3 (1 file changed): re-indexed 1 file
+
+## Task 2: Hybrid Search and Reranking
+Run: `python src/evaluate.py`
+
+Files: `src/search.py` (BM25, vector, hybrid with RRF, cross-encoder reranker),
+`src/evaluate.py` (10 questions, hit rate @3).
+
+Results (96 chunks):
+- Hit rate @3: BM25 9/10 | Vector 9/10 | Hybrid 10/10 | Hybrid + rerank 10/10
+
+Notes:
+- BM25 is strong on exact codes like POL-204 and weak when the question
+  uses different words than the document.
+- Vector search handles paraphrased questions but can miss exact codes.
+- RRF combines both rankings, so hybrid covers both cases.
+- The reranker (top 20 in, top 5 out) re-scores candidates with a cross-encoder.

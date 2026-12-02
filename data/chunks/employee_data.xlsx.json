@@ -1,30 +1,530 @@
 [
   {
-    "text": "Employee_ID: HR-204, Name: Arun, Department: HR",
+    "text": "Employee_ID: HR-204, Name: Arun, Department: HR, Leave_Balance: 12, Salary: 52000",
     "source": "employee_data.xlsx",
     "page_or_section": "sheet Employees, row 2",
     "created_date": "2026-12-02T11:20:10",
-    "last_synced_at": "2026-12-02T12:56:14",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "hr"
     ]
   },
   {
-    "text": "Employee_ID: IT-101, Name: Priya, Department: IT",
+    "text": "Employee_ID: IT-101, Name: Priya, Department: IT, Leave_Balance: 8, Salary: 68000",
     "source": "employee_data.xlsx",
     "page_or_section": "sheet Employees, row 3",
     "created_date": "2026-12-02T11:20:10",
-    "last_synced_at": "2026-12-02T12:56:14",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "hr"
     ]
   },
   {
-    "text": "Employee_ID: FN-302, Name: Kumar, Department: Finance",
+    "text": "Employee_ID: FN-302, Name: Kumar, Department: Finance, Leave_Balance: 15, Salary: 61000",
     "source": "employee_data.xlsx",
     "page_or_section": "sheet Employees, row 4",
     "created_date": "2026-12-02T11:20:10",
-    "last_synced_at": "2026-12-02T12:56:14",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-400, Name: Ravi, Department: HR, Leave_Balance: 4, Salary: 66000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 5",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-401, Name: Meena, Department: IT, Leave_Balance: 2, Salary: 46000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 6",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-402, Name: Suresh, Department: Finance, Leave_Balance: 3, Salary: 61000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 7",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-403, Name: Divya, Department: Sales, Leave_Balance: 14, Salary: 60000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 8",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-404, Name: Karthik, Department: Operations, Leave_Balance: 20, Salary: 54000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 9",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-405, Name: Anitha, Department: HR, Leave_Balance: 6, Salary: 36000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 10",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-406, Name: Vijay, Department: IT, Leave_Balance: 15, Salary: 31000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 11",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-407, Name: Lakshmi, Department: Finance, Leave_Balance: 12, Salary: 57000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 12",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-408, Name: Ganesh, Department: Sales, Leave_Balance: 19, Salary: 78000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 13",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-409, Name: Deepa, Department: Operations, Leave_Balance: 0, Salary: 74000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 14",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-410, Name: Manoj, Department: HR, Leave_Balance: 14, Salary: 47000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 15",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-411, Name: Revathi, Department: IT, Leave_Balance: 7, Salary: 67000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 16",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-412, Name: Sathish, Department: Finance, Leave_Balance: 3, Salary: 87000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 17",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-413, Name: Kavya, Department: Sales, Leave_Balance: 10, Salary: 31000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 18",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-414, Name: Naveen, Department: Operations, Leave_Balance: 0, Salary: 31000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 19",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-415, Name: Pooja, Department: HR, Leave_Balance: 20, Salary: 64000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 20",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-416, Name: Rahul, Department: IT, Leave_Balance: 0, Salary: 90000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 21",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-417, Name: Sneha, Department: Finance, Leave_Balance: 12, Salary: 73000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 22",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-418, Name: Hari, Department: Sales, Leave_Balance: 6, Salary: 57000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 23",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-419, Name: Nithya, Department: Operations, Leave_Balance: 0, Salary: 63000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 24",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-420, Name: Prakash, Department: HR, Leave_Balance: 7, Salary: 78000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 25",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-421, Name: Swathi, Department: IT, Leave_Balance: 14, Salary: 90000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 26",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-422, Name: Mohan, Department: Finance, Leave_Balance: 15, Salary: 65000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 27",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-423, Name: Geetha, Department: Sales, Leave_Balance: 7, Salary: 52000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 28",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-424, Name: Bala, Department: Operations, Leave_Balance: 7, Salary: 73000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 29",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-425, Name: Janani, Department: HR, Leave_Balance: 7, Salary: 78000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 30",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-426, Name: Dinesh, Department: IT, Leave_Balance: 14, Salary: 90000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 31",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-427, Name: Shalini, Department: Finance, Leave_Balance: 9, Salary: 89000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 32",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-428, Name: Venkat, Department: Sales, Leave_Balance: 0, Salary: 56000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 33",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-429, Name: Bhavani, Department: Operations, Leave_Balance: 17, Salary: 89000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 34",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-430, Name: Ajay, Department: HR, Leave_Balance: 20, Salary: 36000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 35",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-431, Name: Keerthi, Department: IT, Leave_Balance: 5, Salary: 70000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 36",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-432, Name: Siva, Department: Finance, Leave_Balance: 9, Salary: 37000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 37",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-433, Name: Harini, Department: Sales, Leave_Balance: 10, Salary: 87000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 38",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-434, Name: Gopal, Department: Operations, Leave_Balance: 16, Salary: 89000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 39",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-435, Name: Mythili, Department: HR, Leave_Balance: 13, Salary: 62000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 40",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-436, Name: Raja, Department: IT, Leave_Balance: 6, Salary: 49000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 41",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-437, Name: Sudha, Department: Finance, Leave_Balance: 9, Salary: 67000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 42",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-438, Name: Arjun, Department: Sales, Leave_Balance: 15, Salary: 84000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 43",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-439, Name: Indira, Department: Operations, Leave_Balance: 16, Salary: 55000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 44",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-440, Name: Murali, Department: HR, Leave_Balance: 18, Salary: 84000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 45",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-441, Name: Preethi, Department: IT, Leave_Balance: 1, Salary: 60000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 46",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-442, Name: Senthil, Department: Finance, Leave_Balance: 7, Salary: 77000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 47",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-443, Name: Roja, Department: Sales, Leave_Balance: 12, Salary: 56000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 48",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-444, Name: Kiran, Department: Operations, Leave_Balance: 5, Salary: 53000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 49",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: HR-445, Name: Vasanth, Department: HR, Leave_Balance: 17, Salary: 86000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 50",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: IT-446, Name: Latha, Department: IT, Leave_Balance: 11, Salary: 35000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 51",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: FN-447, Name: Selvam, Department: Finance, Leave_Balance: 14, Salary: 72000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 52",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: SL-448, Name: Uma, Department: Sales, Leave_Balance: 16, Salary: 36000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 53",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Employee_ID: OP-449, Name: Babu, Department: Operations, Leave_Balance: 5, Salary: 63000",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Employees, row 54",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "hr"
     ]
@@ -34,7 +534,7 @@
     "source": "employee_data.xlsx",
     "page_or_section": "sheet Departments, row 2",
     "created_date": "2026-12-02T11:20:10",
-    "last_synced_at": "2026-12-02T12:56:14",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "hr"
     ]
@@ -44,7 +544,7 @@
     "source": "employee_data.xlsx",
     "page_or_section": "sheet Departments, row 3",
     "created_date": "2026-12-02T11:20:10",
-    "last_synced_at": "2026-12-02T12:56:14",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "hr"
     ]
@@ -54,7 +554,27 @@
     "source": "employee_data.xlsx",
     "page_or_section": "sheet Departments, row 4",
     "created_date": "2026-12-02T11:20:10",
-    "last_synced_at": "2026-12-02T12:56:14",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Department_ID: D04, Department: Sales, Manager: Meena",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Departments, row 5",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
+    "allowed_roles": [
+      "hr"
+    ]
+  },
+  {
+    "text": "Department_ID: D05, Department: Operations, Manager: Suresh",
+    "source": "employee_data.xlsx",
+    "page_or_section": "sheet Departments, row 6",
+    "created_date": "2026-12-02T11:20:10",
+    "last_synced_at": "2026-12-02T14:05:22",
     "allowed_roles": [
       "hr"
     ]
